@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010112-C63C-DoubleExponentialLimitOneWithTwoRationalReciprocalSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "595122f3aba5ac7cd897a4a7ed4c2800f7a3c3095323197fc1b904cd09f507fb",
+      "source": {
+        "revision": "2631d8f1974f1a2bb1fe487d2886995a684c5a39",
+        "path": "README.md",
+        "sha256": "a77fcfa028760dd3a95c5dd17de264eab5ba74a31f4baf3571adcd23c892b279",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Page 104, paragraph beginning “Once I asked”, the necessity assertion ending “must tend to 1”.",
+        "prior_credit": "Erdős stated the necessity of the limit. Kovač and Tao left this critical scale unresolved in their paper. Kenta Kitamura later gave a Lean proof of the corresponding zero logarithmic limit for every admissible sequence. Rescaling for the starting index and composing with the exponential function gives the limit stated here."
+      },
+      "reading": {
+        "en": {
+          "statement": "Must every sequence satisfying the assumptions obey $\\lim_{n\\to\\infty}a_n^{1/2^n}=1$?",
+          "title": "Erdős Problem 265 on the double-exponential limit with two rational reciprocal sums",
+          "value": "A proof would establish a common limit at the specified scale for all sequences in the problem. A counterexample would give a sequence whose normalized roots exceed one by a fixed positive amount infinitely often."
+        },
+        "zh": {
+          "statement": "每个满足假设的序列是否都必有 $\\lim_{n\\to\\infty}a_n^{1/2^n}=1$？",
+          "title": "Erdős 第 265 题的双指数尺度极限为一猜想",
+          "value": "证明将确定所有符合条件的序列在该尺度下共有的极限。反例将给出一个符合条件的序列，其归一化后的根值无穷多次超过一加某个固定正数。"
+        }
+      }
+    }
+  }
 }
